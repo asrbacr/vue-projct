@@ -1,0 +1,30 @@
+@import url("./font/dm-serif-display.css");
+@import url("./font/jost.css");
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Jost", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  color: #292f36;
+}
+
+.text-serif {
+  font-family: "DM Serif Display", serif;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.header {
+  justify-content: space-between;
+}
+.header__logo svg path {
+  fill: #cda274;
+}/*# sourceMappingURL=style.css.map */
