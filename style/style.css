@@ -30,6 +30,10 @@ body {
   display: flex;
 }
 
+.d-none {
+  display: none;
+}
+
 .flex-column {
   flex-direction: column;
 }
@@ -304,4 +308,29 @@ body {
 .post__body {
   padding: 52px 34px;
   justify-content: space-between;
+}
+
+.blog-details {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  gap: 52px;
+}
+.blog-details .tags__header {
+  font-size: 25px;
+  margin-bottom: 24px;
+}
+.blog-details .tags__list {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.blog-details .tags__el {
+  font-size: 18px;
+  padding: 9px 30px;
+  border-radius: 10px;
+  background-color: #f4f0ec;
+  cursor: pointer;
+}
+.blog-details .tags__el.active {
+  background-color: #292f36;
+  color: #f4f0ec;
 }/*# sourceMappingURL=style.css.map */

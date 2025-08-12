@@ -35,6 +35,10 @@ body {
   display: flex;
 }
 
+.d-none {
+  display: none;
+}
+
 .flex-column {
   flex-direction: column;
 }
@@ -357,6 +361,37 @@ body {
 
   &__body {
     padding: 52px 34px;
-    justify-content: space-between;;
+    justify-content: space-between;
+  }
+}
+
+.blog-details {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  gap: 52px;
+
+  .tags {
+    &__header {
+      font-size: 25px;
+      margin-bottom: 24px;
+    }
+
+    &__list {
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    &__el {
+      font-size: 18px;
+      padding: 9px 30px;
+      border-radius: 10px;
+      background-color: $color-option;
+      cursor: pointer;
+
+      &.active {
+        background-color: $color-text;
+        color: $color-option;
+      }
+    }
   }
 }
