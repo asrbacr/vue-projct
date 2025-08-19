@@ -1,5 +1,6 @@
 @import url("./font/dm-serif-display.css");
 @import url("./font/jost.css");
+@import url("./_variables.scss");
 * {
   margin: 0;
   padding: 0;
