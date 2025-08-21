@@ -1,10 +1,7 @@
-@import url("./font/dm-serif-display.css");
-@import url("./font/jost.css");
+@import url("../font/dm-serif-display.css");
+@import url("../font/jost.css");
 
-@import url("./_variables.scss");
-// $color: #cda274;
-// $color-text: #292f36;
-// $color-option: #f4f0ec;
+@import "variables";
 
 * {
   margin: 0;

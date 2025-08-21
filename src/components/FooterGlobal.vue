@@ -71,31 +71,4 @@
 export default {};
 </script>
 
-<style lang="scss">
-.footer {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr 0.9fr;
-  gap: 100px;
-  margin-bottom: 50px;
-
-  &__text {
-    margin-top: 18px;
-  }
-
-  &__links {
-    margin-top: 30px;
-    gap: 55px;
-  }
-
-  &__h3 {
-    font-size: 25px;
-    font-weight: 400;
-    line-height: 125%;
-  }
-
-  &__ref {
-    gap: 26px;
-    line-height: 150%;
-  }
-}
-</style>
+<style lang="scss"></style>

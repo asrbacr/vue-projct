@@ -29,28 +29,4 @@
 export default {};
 </script>
 
-<style lang="scss">
-@use "@/assets/style/_variables.scss" as *;
-
-.header {
-  justify-content: space-between;
-  margin: 50px auto;
-
-  &__logo {
-    cursor: pointer;
-    gap: 10px;
-
-    svg path {
-      fill: $color;
-    }
-  }
-
-  &__name {
-    font-size: 40px;
-  }
-
-  &__ul {
-    gap: 20px;
-  }
-}
-</style>
+<style lang="scss"></style>
