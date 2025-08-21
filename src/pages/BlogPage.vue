@@ -1,12 +1,6 @@
 <template>
   <HeaderGlobal />
-  <div class="page d-flex align-center mb-el">
-    <img :src="titleImg" alt="title-kitchen" class="page__img" />
-    <div class="page__wrap d-flex flex-column align-center">
-      <h2 class="h2 text-serif">Articles & News</h2>
-      <p class="subtitle">Home / Blog</p>
-    </div>
-  </div>
+  <TitleImagePageComponent :srcImg="titleImg" :header="'Articles & News'" :subtitle="'Home / Blog'"/>
 
   <div class="post center d-flex flex-column">
     <h3 class="h2 text-serif post__header">Latest Post</h3>
@@ -89,6 +83,7 @@
 import FooterGlobal from "@/components/FooterGlobal.vue";
 import HeaderGlobal from "@/components/HeaderGlobal.vue";
 import titleImg from "@/assets/img/title-page.png";
+import TitleImagePageComponent from "@/components/TitleImagePageComponent.vue";
 
 export default {
   data() {
@@ -143,6 +138,7 @@ export default {
   components: {
     HeaderGlobal,
     FooterGlobal,
+    TitleImagePageComponent,
   },
 };
 </script>

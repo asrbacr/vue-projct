@@ -1,13 +1,7 @@
 <template>
   <div>
     <HeaderGlobal />
-    <div class="page d-flex align-center mb-el">
-      <img
-        src="../assets/img/title-blog-details.png"
-        alt="title-photo"
-        class="page__img"
-      />
-    </div>
+    <TitleImagePageComponent :srcImg="titleImg" />
 
     <div class="blog-details center" id="blog-details">
       <div class="blog-details__body" v-if="renderCard">
@@ -102,10 +96,12 @@
 <script>
 import HeaderGlobal from "@/components/HeaderGlobal.vue";
 import FooterGlobal from "@/components/FooterGlobal.vue";
+import TitleImagePageComponent from "@/components/TitleImagePageComponent.vue";
 
 export default {
   data() {
     return {
+      titleImg: require("@/assets/img/title-blog-details.png"),
       designCards: [
         {
           photo: require("@/assets/img/blog-1.jpg"),
@@ -162,6 +158,7 @@ export default {
   components: {
     HeaderGlobal,
     FooterGlobal,
+    TitleImagePageComponent,
   },
   computed: {
     renderCard() {
