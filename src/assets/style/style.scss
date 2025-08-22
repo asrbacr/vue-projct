@@ -417,8 +417,7 @@ body {
   .group__wrap {
     margin-top: 61px;
     column-count: 2;
-    gap: 30px;
-
+    column-gap: 30px;
 
     img {
       object-fit: cover;
@@ -427,5 +426,6 @@ body {
 
   .group__card {
     margin-bottom: 35px;
+    break-inside: avoid;
   }
 }
