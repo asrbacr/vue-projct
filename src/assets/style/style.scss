@@ -393,3 +393,39 @@ body {
     }
   }
 }
+
+.our-project {
+  .group-list {
+    border: 1px solid $color;
+    border-radius: 18px;
+  }
+
+  .group__el {
+    padding: 26px 66px;
+    color: $color-text;
+    cursor: pointer;
+    border-radius: 18px;
+    font-size: 18px;
+    font-weight: 600;
+
+    &.active {
+      background-color: $color;
+      color: $color-option;
+    }
+  }
+
+  .group__wrap {
+    margin-top: 61px;
+    column-count: 2;
+    gap: 30px;
+
+
+    img {
+      object-fit: cover;
+    }
+  }
+
+  .group__card {
+    margin-bottom: 35px;
+  }
+}

@@ -1,6 +1,7 @@
 <template>
   <IndexPage />
-  <BlogPage />
+  <!-- <BlogPage /> -->
+  <OurProjectPage />
   <BlogDetailsPage />
 </template>
 
@@ -8,12 +9,14 @@
 import IndexPage from "./pages/IndexPage.vue";
 import BlogPage from "./pages/BlogPage.vue";
 import BlogDetailsPage from "./pages/BlogDetailsPage.vue";
+import OurProjectPage from "./pages/OurProjectPage.vue";
 
 export default {
   components: {
     IndexPage,
     BlogPage,
     BlogDetailsPage,
+    OurProjectPage,
   },
 };
 </script>
