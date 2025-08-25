@@ -22,14 +22,14 @@
     </p>
     <div class="projects__wrap">
       <div
-        :class="'item item-' + (index + 1) + ' d-flex flex-column'"
-        v-for="(projectCard, index) in projectCards"
+        :class="'item item-' + projectCard.id + ' d-flex flex-column'"
+        v-for="(projectCard, index) in indexPageCards(0, 7, 2, 4)"
         :key="index"
       >
-        <img :src="projectCard.link" alt="item-{{index}}" />
+        <img :src="projectCard.photo" :alt="'item-' + projectCard.id" />
         <div class="projects__cart d-flex align-center">
           <div class="projects__text">
-            <p class="projects__name text-serif">{{ projectCard.name }}</p>
+            <p class="projects__name text-serif">{{ projectCard.style }} {{ projectCard.group }}</p>
             <p class="projects__group">{{ projectCard.group }}</p>
           </div>
           <a href="#" class="projects__btn"
@@ -95,10 +95,14 @@
       of&nbsp;using.
     </p>
     <div class="blog__wrap d-flex">
-      <div class="blog__card" v-for="(card, index) in designCards" :key="index">
+      <div
+        class="blog__card"
+        v-for="card in indexPageCards(1, 3, 5, 6, 7, 2)"
+        :key="card.id"
+      >
         <div class="blog__img">
-          <img :src="card.src" :alt="card.photo" />
-          <p class="blog__sign">{{ card.signature }}</p>
+          <img :src="card.photo" :alt="card.photo" />
+          <p class="blog__sign">{{ card.group }} Design</p>
         </div>
         <p class="blog__name text-serif">
           {{ card.text }}
@@ -133,6 +137,7 @@
 <script>
 import HeaderGlobal from "@/components/HeaderGlobal.vue";
 import FooterGlobal from "@/components/FooterGlobal.vue";
+import { mapGetters } from "vuex";
 
 export default {
   data() {
@@ -159,7 +164,7 @@ export default {
           group: "Decor / Artchitecture",
         },
       ],
-      designCards: [
+      designCardsDop: [
         {
           photo: "blog-1",
           src: require("@/assets/img/blog-1.jpg"),
@@ -193,6 +198,14 @@ export default {
   components: {
     HeaderGlobal,
     FooterGlobal,
+  },
+  computed: {
+    ...mapGetters(["indexPageCards"]),
+  },
+  methods: {
+    getCardsByIndexes(indexes) {
+      return this.indexPageCards(...indexes);
+    },
   },
 };
 </script>
