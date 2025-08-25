@@ -142,7 +142,9 @@ body {
       "item-3 item-4";
 
     .item img {
-      max-width: 100%;
+      width: 525px;
+      height: 545px;
+      object-fit: cover;
     }
 
     .item-1 {
@@ -246,9 +248,11 @@ body {
     margin-bottom: 20px;
 
     img {
-      width: 100%;
       border-top-left-radius: 45px;
       border-top-right-radius: 45px;
+      width: 340px;
+      height: 290px;
+      object-fit: cover;
     }
   }
 
