@@ -1,8 +1,9 @@
 <template>
-  <IndexPage />
+  <!-- <IndexPage /> -->
   <!-- <BlogPage /> -->
-  <OurProjectPage />
-  <BlogDetailsPage />
+  <!-- <OurProjectPage /> -->
+  <!-- <BlogDetailsPage /> -->
+   <ProjectDetailsPage />
 </template>
 
 <script>
@@ -10,6 +11,7 @@ import IndexPage from "./pages/IndexPage.vue";
 import BlogPage from "./pages/BlogPage.vue";
 import BlogDetailsPage from "./pages/BlogDetailsPage.vue";
 import OurProjectPage from "./pages/OurProjectPage.vue";
+import ProjectDetailsPage from "./pages/ProjectDetailsPage.vue";
 
 export default {
   components: {
@@ -17,6 +19,7 @@ export default {
     BlogPage,
     BlogDetailsPage,
     OurProjectPage,
+    ProjectDetailsPage,
   },
 };
 </script>

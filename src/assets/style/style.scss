@@ -433,3 +433,15 @@ body {
     break-inside: avoid;
   }
 }
+
+.project-details {
+  .wrap {
+    margin-top: 3px;
+    margin-bottom: 100px;
+    width: 65%;
+
+    p {
+      line-height: 150%;
+    }
+  }
+}
