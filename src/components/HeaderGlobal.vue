@@ -1,6 +1,6 @@
 <template>
   <header class="header center d-flex align-center">
-    <div class="header__logo d-flex align-center">
+    <RouterLink class="header__logo d-flex align-center" to="/">
       <svg
         width="34"
         height="34"
@@ -14,18 +14,20 @@
         />
       </svg>
       <p class="header__name text-serif">Interno</p>
-    </div>
+    </RouterLink>
     <nav>
       <ul class="header__ul d-flex">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Project</a></li>
-        <li><a href="#">Blog</a></li>
+        <li><RouterLink to="/">Home</RouterLink></li>
+        <li><RouterLink to="/project">Project</RouterLink></li>
+        <li><RouterLink to="/blog">Blog</RouterLink></li>
       </ul>
     </nav>
   </header>
 </template>
 
 <script>
+import { RouterLink } from "vue-router";
+
 export default {};
 </script>
 

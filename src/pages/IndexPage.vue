@@ -8,7 +8,7 @@
           There are many variations of&nbsp;the passages of&nbsp;lorem Ipsum
           fromavailable, majority.
         </p>
-        <a href="#" class="btn title__btn">Get Started</a>
+        <RouterLink to="/" class="btn title__btn">Get Started</RouterLink>
       </div>
     </div>
   </div>

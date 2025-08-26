@@ -1,0 +1,29 @@
+import { createRouter, createWebHistory } from "vue-router";
+
+const routes = [
+  {
+    path: '/',
+    name: 'Home',
+    component: () => import('@/pages/IndexPage.vue'),
+  },
+  {
+    path: '/project',
+    name: 'project',
+    component: () => import('@/pages/OurProjectPage.vue'),
+  },
+  {
+    path: '/blog',
+    name: 'Blog',
+    component: () => import('@/pages/BlogPage.vue'),
+  },
+];
+const router = createRouter({
+  history: createWebHistory(process.env.BASE_URL),
+  routes,
+  scrollBehavior(to, form, savePosition) {
+    return {
+      top: 0,
+    };
+  },
+});
+export default router;

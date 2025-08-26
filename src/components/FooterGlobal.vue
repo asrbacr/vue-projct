@@ -52,9 +52,9 @@
     </div>
     <div class="footer__ref d-flex flex-column">
       <h3 class="footer__h3 text-serif">Pages</h3>
-      <a href="#" class="footer__link">Home</a>
-      <a href="#" class="footer__link">Project</a>
-      <a href="#" class="footer__link">Blog</a>
+      <RouterLink to="/" class="footer__link">Home</RouterLink>
+      <RouterLink to="/project" class="footer__link">Project</RouterLink>
+      <RouterLink to="/blog" class="footer__link">Blog</RouterLink>
     </div>
     <div class="footer__ref d-flex flex-column">
       <h3 class="footer__h3 text-serif">Contact</h3>
