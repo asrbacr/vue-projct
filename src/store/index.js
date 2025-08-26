@@ -15,11 +15,11 @@ export default createStore({
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1:
+          photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/fs/907d78138216073.6218d6d342d13.jpg",
-          proto_2:
+          photo_2:
             "https://mir-s3-cdn-cf.behance.net/project_modules/fs/f94d4a138216073.630c50ad169b5.jpg",
-          proto_3:
+          photo_3:
             "https://mir-s3-cdn-cf.behance.net/project_modules/fs/8b7fca138216073.630c50ad1714c.jpg",
         },
         data: "25 December, 2025",
@@ -36,9 +36,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1:
+          photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/0b9a12132532431.61aa9f5d79e68.png",
-          proto_2:
+          photo_2:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/01dd24132532431.61aa9f5d7a819.png",
         },
         data: "25 December, 2025",
@@ -55,11 +55,11 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1:
+          photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/692b35194049427.65f73f2ebf08f.jpg",
-          proto_2:
+          photo_2:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/917510194049427.65f73f2ebe1d4.jpg",
-          proto_3:
+          photo_3:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/a3d984194049427.65f73f2f52a69.jpg",
         },
         data: "25 December, 2025",
@@ -76,11 +76,11 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1:
+          photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/da94e477189057.5c845434ea351.jpg",
-          proto_2:
+          photo_2:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/b068ac77189057.5c845434ea025.jpg",
-          proto_3:
+          photo_3:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/f1c34177189057.5c8454353d112.jpg",
         },
         data: "25 December, 2025",
@@ -96,9 +96,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "https://mir-s3-cdn-cf.behance.net/project_modules/fs/f6a2b0207122587.66d8332e1ff31.jpg",
-          proto_2: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/f4b2e4207122587.66d8332e20cfe.jpg",
-          proto_3: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/4cf01a207122587.66d8332e20634.jpg",
+          photo_1: "https://mir-s3-cdn-cf.behance.net/project_modules/fs/f6a2b0207122587.66d8332e1ff31.jpg",
+          photo_2: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/f4b2e4207122587.66d8332e20cfe.jpg",
+          photo_3: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/4cf01a207122587.66d8332e20634.jpg",
         },
         data: "25 December, 2025",
       },
@@ -113,9 +113,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/1b0b1b224991821.6814fe84397f0.jpg",
-          proto_2: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/3a375f224991821.6814fe8431781.jpeg",
-          proto_3: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/d63e82224991821.6814fe84389bd.jpeg",
+          photo_1: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/1b0b1b224991821.6814fe84397f0.jpg",
+          photo_2: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/3a375f224991821.6814fe8431781.jpeg",
+          photo_3: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/d63e82224991821.6814fe84389bd.jpeg",
         },
         data: "25 December, 2025",
       },
@@ -130,8 +130,8 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9d6d09232848681.68a49233690c4.jpg",
-          proto_2: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/d0fc25232848681.68a492336897e.jpg",
+          photo_1: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9d6d09232848681.68a49233690c4.jpg",
+          photo_2: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/d0fc25232848681.68a492336897e.jpg",
         },
         data: "25 December, 2025",
       },
@@ -146,8 +146,8 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/7f40b1149079223.62e10819721ba.jpg",
-          proto_2: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/ec9b8f149079223.62e1081971aac.jpg",
+          photo_1: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/7f40b1149079223.62e10819721ba.jpg",
+          photo_2: "https://mir-s3-cdn-cf.behance.net/project_modules/disp/ec9b8f149079223.62e1081971aac.jpg",
         },
         data: "25 December, 2025",
       },
@@ -162,9 +162,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/9/1.jpg",
-          proto_2: "@/assets/img/slider/9/2.jpg",
-          proto_3: "@/assets/img/slider/9/3.jpg",
+          photo_1: "@/assets/img/slider/9/1.jpg",
+          photo_2: "@/assets/img/slider/9/2.jpg",
+          photo_3: "@/assets/img/slider/9/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -179,9 +179,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/10/1.jpg",
-          proto_2: "@/assets/img/slider/10/2.jpg",
-          proto_3: "@/assets/img/slider/10/3.jpg",
+          photo_1: "@/assets/img/slider/10/1.jpg",
+          photo_2: "@/assets/img/slider/10/2.jpg",
+          photo_3: "@/assets/img/slider/10/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -196,9 +196,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/11/1.jpg",
-          proto_2: "@/assets/img/slider/11/2.jpg",
-          proto_3: "@/assets/img/slider/11/3.jpg",
+          photo_1: "@/assets/img/slider/11/1.jpg",
+          photo_2: "@/assets/img/slider/11/2.jpg",
+          photo_3: "@/assets/img/slider/11/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -213,9 +213,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/12/1.jpg",
-          proto_2: "@/assets/img/slider/12/2.jpg",
-          proto_3: "@/assets/img/slider/12/3.jpg",
+          photo_1: "@/assets/img/slider/12/1.jpg",
+          photo_2: "@/assets/img/slider/12/2.jpg",
+          photo_3: "@/assets/img/slider/12/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -230,9 +230,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/13/1.jpg",
-          proto_2: "@/assets/img/slider/13/2.jpg",
-          proto_3: "@/assets/img/slider/13/3.jpg",
+          photo_1: "@/assets/img/slider/13/1.jpg",
+          photo_2: "@/assets/img/slider/13/2.jpg",
+          photo_3: "@/assets/img/slider/13/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -247,9 +247,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/14/1.jpg",
-          proto_2: "@/assets/img/slider/14/2.jpg",
-          proto_3: "@/assets/img/slider/14/3.jpg",
+          photo_1: "@/assets/img/slider/14/1.jpg",
+          photo_2: "@/assets/img/slider/14/2.jpg",
+          photo_3: "@/assets/img/slider/14/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -264,9 +264,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/15/1.jpg",
-          proto_2: "@/assets/img/slider/15/2.jpg",
-          proto_3: "@/assets/img/slider/15/3.jpg",
+          photo_1: "@/assets/img/slider/15/1.jpg",
+          photo_2: "@/assets/img/slider/15/2.jpg",
+          photo_3: "@/assets/img/slider/15/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -281,9 +281,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/16/1.jpg",
-          proto_2: "@/assets/img/slider/16/2.jpg",
-          proto_3: "@/assets/img/slider/16/3.jpg",
+          photo_1: "@/assets/img/slider/16/1.jpg",
+          photo_2: "@/assets/img/slider/16/2.jpg",
+          photo_3: "@/assets/img/slider/16/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -298,9 +298,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/17/1.jpg",
-          proto_2: "@/assets/img/slider/17/2.jpg",
-          proto_3: "@/assets/img/slider/17/3.jpg",
+          photo_1: "@/assets/img/slider/17/1.jpg",
+          photo_2: "@/assets/img/slider/17/2.jpg",
+          photo_3: "@/assets/img/slider/17/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -315,9 +315,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/18/1.jpg",
-          proto_2: "@/assets/img/slider/18/2.jpg",
-          proto_3: "@/assets/img/slider/18/3.jpg",
+          photo_1: "@/assets/img/slider/18/1.jpg",
+          photo_2: "@/assets/img/slider/18/2.jpg",
+          photo_3: "@/assets/img/slider/18/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -332,9 +332,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/19/1.jpg",
-          proto_2: "@/assets/img/slider/19/2.jpg",
-          proto_3: "@/assets/img/slider/19/3.jpg",
+          photo_1: "@/assets/img/slider/19/1.jpg",
+          photo_2: "@/assets/img/slider/19/2.jpg",
+          photo_3: "@/assets/img/slider/19/3.jpg",
         },
         data: "25 December, 2025",
       },
@@ -349,9 +349,9 @@ Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum labor
             
 Lorem, ipsum dolor sit amet consectetur adipisicing elit. In nobis nostrum laborum excepturi fuga illo nesciunt blanditiis alias, doloribus, itaque repellendus. Corrupti harum maxime at excepturi optio impedit fuga consequuntur.`,
         slider: {
-          proto_1: "@/assets/img/slider/20/1.jpg",
-          proto_2: "@/assets/img/slider/20/2.jpg",
-          proto_3: "@/assets/img/slider/20/3.jpg",
+          photo_1: "@/assets/img/slider/20/1.jpg",
+          photo_2: "@/assets/img/slider/20/2.jpg",
+          photo_3: "@/assets/img/slider/20/3.jpg",
         },
       },
     ],
