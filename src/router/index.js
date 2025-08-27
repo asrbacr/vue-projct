@@ -2,19 +2,24 @@ import { createRouter, createWebHistory } from "vue-router";
 
 const routes = [
   {
-    path: '/',
-    name: 'Home',
-    component: () => import('@/pages/IndexPage.vue'),
+    path: "/",
+    name: "Home",
+    component: () => import("@/pages/IndexPage.vue"),
   },
   {
-    path: '/project',
-    name: 'project',
-    component: () => import('@/pages/OurProjectPage.vue'),
+    path: "/project",
+    name: "project",
+    component: () => import("@/pages/OurProjectPage.vue"),
   },
   {
-    path: '/blog',
-    name: 'Blog',
-    component: () => import('@/pages/BlogPage.vue'),
+    path: "/blog",
+    name: "Blog",
+    component: () => import("@/pages/BlogPage.vue"),
+  },
+  {
+    path: "/:CatchAll(.*)",
+    name: "404",
+    component: () => import("@/pages/NotFound.vue"),
   },
 ];
 const router = createRouter({
