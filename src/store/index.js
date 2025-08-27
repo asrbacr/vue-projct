@@ -12,9 +12,11 @@ export default createStore({
         text: "A sleek minimalist kitchen designed for functionality and harmony.",
         link: "#",
         description: `This minimalist kitchen features clean lines, natural light, and a neutral palette to create a sense of calm. Open shelving and streamlined cabinetry maximize storage without clutter.
-
-Perfect for those who value simplicity and order, this design promotes both style and practicality, ensuring a serene cooking experience.`,
+          <br /><br />
+          Perfect for those who value simplicity and order, this design promotes both style and practicality, ensuring a serene cooking experience.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/fs/907d78138216073.6218d6d342d13.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/fs/907d78138216073.6218d6d342d13.jpg",
           photo_2:
@@ -32,10 +34,12 @@ Perfect for those who value simplicity and order, this design promotes both styl
           "https://mir-s3-cdn-cf.behance.net/project_modules/fs/394ce7132532431.61aa9f5d7ad60.png",
         text: "A modern kitchen blending innovation with contemporary aesthetics.",
         description: `Cutting-edge appliances merge with sleek surfaces in this modern culinary space. The design encourages socializing while cooking, making it ideal for gatherings.
-
-Bold contrasts and glossy finishes create a vibrant, welcoming atmosphere, perfect for the modern lifestyle.`,
+          <br /><br />
+          Bold contrasts and glossy finishes create a vibrant, welcoming atmosphere, perfect for the modern lifestyle.`,
         link: "#",
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/fs/394ce7132532431.61aa9f5d7ad60.png",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/0b9a12132532431.61aa9f5d79e68.png",
           photo_2:
@@ -48,19 +52,25 @@ Bold contrasts and glossy finishes create a vibrant, welcoming atmosphere, perfe
         group: "Kitchen",
         style: "Loft",
         photo:
-          "https://mir-s3-cdn-cf.behance.net/project_modules/fs/3d33d0194049427.65f73f2f5396c.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/source/086602194049427.65f73f2f55814.jpg",
         text: "An industrial loft kitchen with raw textures and open space.",
         link: "#",
         description: `Exposed brick, metal accents, and reclaimed wood define this loft-style kitchen. Its open layout seamlessly connects cooking and living areas.
-
-Ideal for creative spirits, it exudes an urban charm while maintaining everyday practicality.`,
+          <br /><br />
+          Ideal for creative spirits, it exudes an urban charm while maintaining everyday practicality.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/086602194049427.65f73f2f55814.jpg",
           photo_1:
-            "https://mir-s3-cdn-cf.behance.net/project_modules/disp/692b35194049427.65f73f2ebf08f.jpg",
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/3d33d0194049427.65f73f2f5396c.jpg",
           photo_2:
-            "https://mir-s3-cdn-cf.behance.net/project_modules/disp/917510194049427.65f73f2ebe1d4.jpg",
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/364cd4194049427.65f73f2f547c2.jpg",
           photo_3:
-            "https://mir-s3-cdn-cf.behance.net/project_modules/disp/a3d984194049427.65f73f2f52a69.jpg",
+            "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/917510194049427.65f73f2ebe1d4.jpg",
+          photo_4:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/692b35194049427.65f73f2ebf08f.jpg",
+          photo_5:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/a3d984194049427.65f73f2f52a69.jpg",
         },
         data: "05 January, 2025",
       },
@@ -73,9 +83,11 @@ Ideal for creative spirits, it exudes an urban charm while maintaining everyday 
         text: "A charming Provence-style kitchen with rustic elegance.",
         link: "#",
         description: `Soft colors and vintage-inspired details make this kitchen warm and inviting. Natural wood surfaces add authenticity.
-
-The design captures the spirit of the French countryside while offering modern functionality.`,
+          <br /><br />
+          The design captures the spirit of the French countryside while offering modern functionality.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/disp/2df35377189057.5c8454353d75b.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/da94e477189057.5c845434ea351.jpg",
           photo_2:
@@ -94,9 +106,11 @@ The design captures the spirit of the French countryside while offering modern f
         text: "A neoclassical kitchen that blends timeless design with modern needs.",
         link: "#",
         description: `Elegant molding and symmetrical layouts define this space, bringing a sense of grandeur to daily routines. Neutral tones and refined finishes set a classic tone.
-
-Its timeless look ensures it will never go out of style, while concealed storage keeps it functional.`,
+          <br /><br />
+          Its timeless look ensures it will never go out of style, while concealed storage keeps it functional.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/fs/f02dcc207122587.66d8332e1f7dc.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/fs/f6a2b0207122587.66d8332e1ff31.jpg",
           photo_2:
@@ -115,9 +129,11 @@ Its timeless look ensures it will never go out of style, while concealed storage
         text: "A minimalist entrance hall with clean lines and thoughtful details.",
         link: "#",
         description: `A clutter-free design that welcomes you with open space and light. Neutral colors create an airy, peaceful mood.
-
-Built-in storage keeps the area organized, making it as practical as it is stylish.`,
+          <br /><br />
+          Built-in storage keeps the area organized, making it as practical as it is stylish.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/disp/62b567224991821.6814fe8431d9f.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/disp/1b0b1b224991821.6814fe84397f0.jpg",
           photo_2:
@@ -136,9 +152,11 @@ Built-in storage keeps the area organized, making it as practical as it is styli
         text: "A modern entrance hall that sets a striking first impression.",
         link: "#",
         description: `Bold accents and sleek finishes greet visitors with confidence. Lighting is strategically placed to highlight key features.
-
-This hall balances aesthetics and utility, creating a dynamic, inviting entryway.`,
+          <br /><br />
+          This hall balances aesthetics and utility, creating a dynamic, inviting entryway.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/5a92c6232848681.68a49233681a3.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/d0fc25232848681.68a492336897e.jpg",
           photo_2:
@@ -155,9 +173,11 @@ This hall balances aesthetics and utility, creating a dynamic, inviting entryway
         text: "An industrial-style hall with character and charm.",
         link: "#",
         description: `Exposed brick walls and metal elements bring a raw, authentic feel. The space flows seamlessly into the main living area.
-
-It’s a welcoming space that showcases an urban personality right from the door.`,
+          <br /><br />
+          It’s a welcoming space that showcases an urban personality right from the door.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/d8f226149079223.62e1081971402.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/7f40b1149079223.62e10819721ba.jpg",
           photo_2:
@@ -174,9 +194,11 @@ It’s a welcoming space that showcases an urban personality right from the door
         text: "A bright, modern entryway designed for elegance and ease.",
         link: "#",
         description: `Large mirrors and glossy surfaces make the area feel larger and lighter. Storage is hidden but easily accessible.
-
-The result is a functional, stylish transition into the home.`,
+          <br /><br />
+          The result is a functional, stylish transition into the home.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/5405f2106496249.5f91221030a29.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/379b3a106496249.5f91221030fd3.jpg",
           photo_2:
@@ -193,9 +215,11 @@ The result is a functional, stylish transition into the home.`,
         text: "A neoclassical entrance hall with timeless appeal.",
         link: "#",
         description: `Intricate detailing and symmetry bring an air of sophistication to the space. Soft lighting enhances the refined feel.
-
-Perfect for those who want a grand welcome that never goes out of fashion.`,
+          <br /><br />
+          Perfect for those who want a grand welcome that never goes out of fashion.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/736ea9232134905.6896075f21212.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/aa856b232134905.6896075f220e0.jpg",
           photo_2:
@@ -212,9 +236,11 @@ Perfect for those who want a grand welcome that never goes out of fashion.`,
         text: "A grand entrance hall with subtle elegance.",
         link: "#",
         description: `Delicate architectural features add texture and interest. Warm hues make it inviting despite its formality.
-
-It’s an entryway that makes a lasting first impression.`,
+          <br /><br />
+          It’s an entryway that makes a lasting first impression.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/b37212155273223.63513fd8f3437.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/ba9f0a155273223.63513fd8f22a9.jpg",
           photo_2:
@@ -235,9 +261,11 @@ It’s an entryway that makes a lasting first impression.`,
         text: "A minimalist bathroom focused on clarity and calm.",
         link: "#",
         description: `Simple forms and a restrained palette create a spa-like retreat. Natural light enhances the feeling of cleanliness.
-
-Every detail is chosen for function and beauty, removing all unnecessary clutter.`,
+          <br /><br />
+          Every detail is chosen for function and beauty, removing all unnecessary clutter.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/213de2231376011.6888540c9e921.png",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/3c2894231376011.6888540c9db95.png",
           photo_2:
@@ -254,9 +282,11 @@ Every detail is chosen for function and beauty, removing all unnecessary clutter
         text: "A serene bathroom where less truly is more.",
         link: "#",
         description: `Neutral tones and open space promote relaxation. Fixtures are sleek and unobtrusive.
-
-It’s a place for unwinding, where simplicity takes center stage.`,
+          <br /><br />
+          It’s a place for unwinding, where simplicity takes center stage.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/4a4cec232427861.689c1cc1e0853.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/1750b7232427861.689c1cc1e177c.jpg",
           photo_2:
@@ -273,9 +303,11 @@ It’s a place for unwinding, where simplicity takes center stage.`,
         text: "A bold modern bathroom with stylish contrasts.",
         link: "#",
         description: `Dark and light surfaces play off each other for a striking effect. Innovative storage keeps essentials within reach.
-
-Designed for comfort and aesthetic impact, it’s a functional work of art.`,
+          <br /><br />
+          Designed for comfort and aesthetic impact, it’s a functional work of art.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/a33967198680643.6645020da0132.png",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/a33967198680643.6645020da0132.png",
           photo_2:
@@ -292,9 +324,11 @@ Designed for comfort and aesthetic impact, it’s a functional work of art.`,
         text: "An industrial loft bathroom with urban flair.",
         link: "#",
         description: `Concrete textures and metal fixtures define this space. The design maximizes function without sacrificing style.
-
-Perfect for city living, it feels modern yet timeless.`,
+          <br /><br />
+          Perfect for city living, it feels modern yet timeless.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/f9aa63232498161.689d47fface75.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/d8449b232498161.689d47ff32cc0.jpg",
           photo_2:
@@ -311,9 +345,11 @@ Perfect for city living, it feels modern yet timeless.`,
         text: "A charming Provence-inspired bathroom with vintage details.",
         link: "#",
         description: `Soft pastel colors and floral patterns infuse this bathroom with a romantic atmosphere. Wooden accents and classic fittings evoke the charm of the French countryside.
-
-The result is a warm, relaxing space that combines elegance with the comfort of a private retreat.`,
+          <br /><br />
+          The result is a warm, relaxing space that combines elegance with the comfort of a private retreat.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/72b77c53636213.593b1c8ab5dbc.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/09f22253636213.593b1c8ab6909.jpg",
           photo_2:
@@ -332,9 +368,11 @@ The result is a warm, relaxing space that combines elegance with the comfort of 
         text: "A neoclassical bathroom that exudes elegance and balance.",
         link: "#",
         description: `Symmetry and decorative molding give this bathroom a timeless appeal. Light marble surfaces add a touch of luxury without overwhelming the senses.
-
-A calm and refined atmosphere makes it an ideal place to start and end the day in style.`,
+          <br /><br />
+          A calm and refined atmosphere makes it an ideal place to start and end the day in style.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/b79e27231147845.68838ad9f4229.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/996221231147845.68838ada01021.jpg",
           photo_2:
@@ -353,9 +391,11 @@ A calm and refined atmosphere makes it an ideal place to start and end the day i
         text: "A neoclassical bathroom that exudes elegance and balance.",
         link: "#",
         description: `Symmetry and decorative molding give this bathroom a timeless appeal. Light marble surfaces add a touch of luxury without overwhelming the senses.
-
-A calm and refined atmosphere makes it an ideal place to start and end the day in style.`,
+          <br /><br />
+          A calm and refined atmosphere makes it an ideal place to start and end the day in style.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/93d9c2168489205.643bb087f0e76.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/399f39168489205.643bb087ef8b5.jpg",
           photo_2:
@@ -372,9 +412,11 @@ A calm and refined atmosphere makes it an ideal place to start and end the day i
         text: "A minimalist living room with open space and serene tones.",
         link: "#",
         description: `Clean lines and uncluttered surfaces create a calm, airy living environment. Natural light flows freely through the space.
-
-The design focuses on essential pieces, making each one stand out while maintaining overall harmony.`,
+          <br /><br />
+          The design focuses on essential pieces, making each one stand out while maintaining overall harmony.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/1b5a37156201575.6362be118c43b.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/c4dd86156201575.6362be1189c1f.jpg",
           photo_2:
@@ -397,9 +439,11 @@ The design focuses on essential pieces, making each one stand out while maintain
         text: "A modern living room with bold accents and sleek comfort.",
         link: "#",
         description: `Geometric shapes and contrasting textures define this contemporary space. Statement furniture pieces make it stylish yet functional.
-
-Perfect for entertaining or relaxing, it strikes a balance between sophistication and coziness.`,
+          <br /><br />
+          Perfect for entertaining or relaxing, it strikes a balance between sophistication and coziness.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/4e4333220184677.67beb3a59f813.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/93fd3c220184677.67beb3a59e86d.jpg",
           photo_2:
@@ -416,9 +460,11 @@ Perfect for entertaining or relaxing, it strikes a balance between sophisticatio
         text: "A modern lounge blending neutral tones with luxurious finishes.",
         link: "#",
         description: `Neutral colors set the tone for comfort, while metallic details add a hint of glamour. The layout encourages conversation and relaxation.
-
-This space exemplifies how minimal ornamentation can still feel rich and inviting.`,
+          <br /><br />
+          This space exemplifies how minimal ornamentation can still feel rich and inviting.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/141fe5222173249.67e184a6886bf.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/69338a222173249.67e184a686b94.jpg",
           photo_2:
@@ -439,9 +485,11 @@ This space exemplifies how minimal ornamentation can still feel rich and invitin
         text: "An industrial loft living room with a creative edge.",
         link: "#",
         description: `Exposed beams, brick walls, and tall windows make this space light-filled and full of character. Neutral furnishings balance the bold architecture.
-
-A perfect setting for both quiet evenings and lively gatherings.`,
+          <br /><br />
+          A perfect setting for both quiet evenings and lively gatherings.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/3b8ee2173365085.648f45485cedd.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/89a7b5173365085.648f45485bfbc.jpg",
           photo_2:
@@ -460,9 +508,11 @@ A perfect setting for both quiet evenings and lively gatherings.`,
         text: "A Provence-style living room with rustic elegance.",
         link: "#",
         description: `Light fabrics, distressed wood, and floral motifs bring a gentle, rural charm. Sunlight enhances the warm, welcoming atmosphere.
-
-It’s a space designed for comfort, conversation, and lingering over coffee.`,
+          <br /><br />
+          It’s a space designed for comfort, conversation, and lingering over coffee.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/30844e50108589.58c7bca006be5.jpg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/f875d350108589.58c7bca0064e5.jpg",
           photo_2:
@@ -489,9 +539,11 @@ It’s a space designed for comfort, conversation, and lingering over coffee.`,
         text: "A refined neoclassical living room with a timeless look.",
         link: "#",
         description: `High ceilings and detailed molding create an atmosphere of grandeur. Plush seating ensures the space is as comfortable as it is beautiful.
-
-This room offers a perfect blend of traditional design and modern livability.`,
+          <br /><br />
+          This room offers a perfect blend of traditional design and modern livability.`,
         slider: {
+          photo_0:
+            "https://mir-s3-cdn-cf.behance.net/project_modules/source/36335c173908817.6498a0f7b538a.jpeg",
           photo_1:
             "https://mir-s3-cdn-cf.behance.net/project_modules/source/fd56bc173908817.6498a0f7b033c.jpeg",
           photo_2:
@@ -513,6 +565,9 @@ This room offers a perfect blend of traditional design and modern livability.`,
       (...indexes) => {
         return state.designCards.filter((_, index) => indexes.includes(index));
       },
+    getDesignCards(state) {
+      return state.designCards;
+    },
   },
   mutations: {},
   actions: {},

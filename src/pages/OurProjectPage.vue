@@ -24,13 +24,13 @@
     </div>
     <div class="group__wrap">
       <div class="group__card" v-for="(card, index) in filteredCards">
-        <img :src="card.photoGroup" alt="" />
+        <img :src="card.photo" :alt="card.text" />
         <div class="projects__cart d-flex align-center">
           <div class="projects__text">
-            <p class="projects__name text-serif">{{ card.signature }}</p>
-            <p class="projects__group">Decor / {{ card.tags }}</p>
+            <p class="projects__name text-serif">{{ card.text }}</p>
+            <p class="projects__group">Design {{ card.style }}</p>
           </div>
-          <a :href="card.link" class="projects__btn"
+          <router-link class="projects__btn" :to="`/project/${card.id}`"
             ><svg
               xmlns="http://www.w3.org/2000/svg"
               width="10"
@@ -46,7 +46,7 @@
                 stroke-linejoin="round"
               ></path>
             </svg>
-          </a>
+          </router-link>
         </div>
       </div>
     </div>
@@ -59,85 +59,13 @@
 import FooterGlobal from "@/components/FooterGlobal.vue";
 import HeaderGlobal from "@/components/HeaderGlobal.vue";
 import TitleImagePageComponent from "@/components/TitleImagePageComponent.vue";
+import { mapGetters } from "vuex";
 
 export default {
   data() {
     return {
       titleImg: require("@/assets/img/title-our-project.png"),
-      selectedGroup: [],
-      uniqueGroups: [],
-      designCards: [
-        {
-          photo: require("@/assets/img/blog-1.jpg"),
-          photoGroup: require("@/assets/img/group__01.jpg"),
-          signature: "Kitchan Design",
-          text: "Let’s Get Solution For Building Construction Work",
-          data: "26 December,2022",
-          link: "#",
-          tags: "Kitchen",
-          group: "Kitchen",
-        },
-        {
-          photo: require("@/assets/img/blog-2.jpg"),
-          photoGroup: require("@/assets/img/group__02.jpg"),
-          signature: "Living Design",
-          text: "Low Cost Latest Invented Interior Designing Ideas.",
-          data: "22 December,2022",
-          link: "#",
-          tags: "Building",
-          group: "Kitchen",
-        },
-        {
-          photo: require("@/assets/img/blog-3.jpg"),
-          photoGroup: require("@/assets/img/group__03.jpg"),
-          signature: "Interior Design",
-          text: "Best For Any Office & Business Interior Solution",
-          data: "25 December,2022",
-          link: "#",
-          tags: "Bedroom",
-          group: "Bedroom",
-        },
-        {
-          photo: require("@/assets/img/Photo-5.jpg"),
-          photoGroup: require("@/assets/img/group__04.jpg"),
-          signature: "Kitchan Design",
-          text: "Let’s Get Solution For Building Construction Work",
-          data: "26 December,2022",
-          link: "#",
-          tags: "Architecture",
-          group: "Bedroom",
-        },
-        {
-          photo: require("@/assets/img/Photo-6.jpg"),
-          photoGroup: require("@/assets/img/group__05.jpg"),
-          signature: "Living Design",
-          text: "Low Cost Latest Invented Interior Designing Ideas.",
-          data: "22 December,2022",
-          link: "#",
-          tags: "Kitchen Planning",
-          group: "Bathroom",
-        },
-        {
-          photo: require("@/assets/img/blog-3.jpg"),
-          photoGroup: require("@/assets/img/group__06.jpg"),
-          signature: "Interior Design",
-          text: "Best For Any Office & Business Interior Solution",
-          data: "25 December,2022",
-          link: "#",
-          tags: "Bedroom",
-          group: "Bathroom",
-        },
-        {
-          photo: require("@/assets/img/Photo-7.jpg"),
-          photoGroup: require("@/assets/img/group__07.jpg"),
-          signature: "Interior Design",
-          text: "Best For Any Office & Business Interior Solution",
-          data: "25 December,2022",
-          link: "#",
-          tags: "Bedroom Design",
-          group: "Living Area",
-        },
-      ],
+      selectedGroup: null,
     };
   },
   components: {
@@ -146,18 +74,21 @@ export default {
     TitleImagePageComponent,
   },
   computed: {
+    ...mapGetters(["getDesignCards"]),
+    uniqueGroups() {
+      return Array.from(new Set(this.getDesignCards.map((card) => card.group)));
+    },
     filteredCards() {
-      return this.designCards.filter(
+      return this.getDesignCards.filter(
         (card) => card.group === this.selectedGroup
       );
     },
-    uniqueGroups() {
-      this.uniqueGroups = new Set();
-      this.designCards.forEach((card) => {
-        this.uniqueGroups.add(card.group);
-      });
-      return Array.from(this.uniqueGroups);
-    },
+  },
+  mounted() {
+    // При монтировании сразу выбираем второй элемент (index == 1)
+    if (this.uniqueGroups.length > 1) {
+      this.selectedGroup = this.uniqueGroups[1];
+    }
   },
 };
 </script>

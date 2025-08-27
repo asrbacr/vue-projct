@@ -14,7 +14,7 @@
     class="mySwiper wrapper-swiper"
   >
     <swiper-slide v-for="(slideUrl, slideKey) in slides" :key="slideKey">
-      <div class="swiper-zoom-container">
+      <div class="swiper-zoom-container" title="Double click to zoom">
         <img :src="slideUrl" />
         <div class="loupe">
           <svg
