@@ -1,6 +1,10 @@
 <template>
   <HeaderGlobal />
-  <TitleImagePageComponent :srcImg="titleImg" :header="'Articles & News'" :subtitle="'Home / Blog'"/>
+  <TitleImagePageComponent
+    :srcImg="titleImg"
+    :header="'Articles & News'"
+    :subtitle="'Home / Blog'"
+  />
 
   <div class="post center d-flex flex-column">
     <h3 class="h2 text-serif post__header">Latest Post</h3>
@@ -22,7 +26,7 @@
         </p>
         <div class="blog__footer d-flex align-center">
           <p class="blog__data">26 December,2022</p>
-          <a href="#" class="blog__btn">
+          <div class="blog__btn">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="10"
@@ -38,7 +42,7 @@
                 stroke-linejoin="round"
               ></path>
             </svg>
-          </a>
+          </div>
         </div>
       </div>
     </div>
@@ -47,15 +51,18 @@
   <div class="post center d-flex flex-column mb-el new-el">
     <h3 class="h2 text-serif post__header">Articles & News</h3>
     <div class="blog__wrap d-flex" id="blogCards">
-      <div class="blog__card" v-for="card in designCards">
+      <div
+        class="blog__card d-flex flex-column"
+        v-for="card in paginationCardsBlog"
+      >
         <div class="blog__img">
           <img :src="card.photo" :alt="card.photo" />
-          <p class="blog__sign">{{ card.signature }}</p>
+          <p class="blog__sign">{{ card.group }} {{ card.style }}</p>
         </div>
         <p class="blog__name text-serif">{{ card.text }}</p>
         <div class="blog__footer d-flex align-center">
           <p class="blog__data">{{ card.data }}</p>
-          <a :href="card.link" class="blog__btn">
+          <router-link :to="`/style/${card.id}`" class="blog__btn">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="10"
@@ -71,8 +78,19 @@
                 stroke-linejoin="round"
               ></path>
             </svg>
-          </a>
+          </router-link>
         </div>
+      </div>
+      <div class="pagination d-flex" v-if="totalPages > 1">
+        <router-link
+          v-for="pageNumber in totalPages"
+          :key="pageNumber"
+          :to="getPageLink(pageNumber)"
+          class="pagination__link"
+          :class="pageNumber === getCurrentPageNumber() ? 'active' : ''"
+        >
+          {{ pageNumber }}
+        </router-link>
       </div>
     </div>
   </div>
@@ -84,61 +102,43 @@ import FooterGlobal from "@/components/FooterGlobal.vue";
 import HeaderGlobal from "@/components/HeaderGlobal.vue";
 import titleImg from "@/assets/img/title-page.png";
 import TitleImagePageComponent from "@/components/TitleImagePageComponent.vue";
+import { mapGetters } from "vuex";
 
 export default {
   data() {
     return {
       titleImg: titleImg,
-      designCards: [
-        {
-          photo: require("@/assets/img/blog-1.jpg"),
-          signature: "Kitchan Design",
-          text: "Let’s Get Solution For Building Construction Work",
-          data: "26 December,2022",
-          link: "#",
-        },
-        {
-          photo: require("@/assets/img/blog-2.jpg"),
-          signature: "Living Design",
-          text: "Low Cost Latest Invented Interior Designing Ideas.",
-          data: "22 December,2022",
-          link: "#",
-        },
-        {
-          photo: require("@/assets/img/blog-3.jpg"),
-          signature: "Interior Design",
-          text: "Best For Any Office & Business Interior Solution",
-          data: "25 December,2022",
-          link: "#",
-        },
-        {
-          photo: require("@/assets/img/Photo-5.jpg"),
-          signature: "Kitchan Design",
-          text: "Let’s Get Solution For Building Construction Work",
-          data: "26 December,2022",
-          link: "#",
-        },
-        {
-          photo: require("@/assets/img/Photo-6.jpg"),
-          signature: "Living Design",
-          text: "Low Cost Latest Invented Interior Designing Ideas.",
-          data: "22 December,2022",
-          link: "#",
-        },
-        {
-          photo: require("@/assets/img/Photo-7.jpg"),
-          signature: "Interior Design",
-          text: "Best For Any Office & Business Interior Solution",
-          data: "25 December,2022",
-          link: "#",
-        },
-      ],
+      itemPerPage: 6,
+      currentPage: 1,
     };
   },
   components: {
     HeaderGlobal,
     FooterGlobal,
     TitleImagePageComponent,
+  },
+  computed: {
+    ...mapGetters(["getDesignCards"]),
+    totalPages() {
+      return Math.ceil(this.getDesignCards.length / this.itemPerPage);
+    },
+    paginationCardsBlog() {
+      const pageNumber = this.getCurrentPageNumber();
+      const startIndex = (pageNumber - 1) * this.itemPerPage;
+      const endIndex = startIndex + this.itemPerPage;
+      return this.getDesignCards.slice(startIndex, endIndex);
+    },
+  },
+  methods: {
+    getCurrentPageNumber() {
+      const pageNumberParam = parseInt(this.$route.params.pageNumber);
+      return isNaN(pageNumberParam) || pageNumberParam < 1
+        ? 1
+        : pageNumberParam;
+    },
+    getPageLink(pageNumber) {
+      return `/blog/${pageNumber}`;
+    },
   },
 };
 </script>

@@ -1,16 +1,14 @@
 <template>
   <HeaderGlobal />
   <TitleImagePageComponent :srcImg="titleImg" />
-  <div v-for="card in indexPageCards(0)" :key="card.id">
+  <div v-for="card in indexPageCards(this.$route.params.id - 1)" :key="card.id">
     <div class="project-details center d-flex flex-column align-center">
       <p class="h2 text-serif">{{ card.group }} {{ card.style }}</p>
       <div class="wrap">
-        <p>
-          {{ card.description }}
-        </p>
+        <p v-html="card.description"></p>
       </div>
     </div>
-    <SwiperSlider :slides="card.slider"/>
+    <SwiperSlider :slides="card.slider" />
   </div>
   <FooterGlobal />
 </template>

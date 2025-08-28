@@ -22,17 +22,19 @@
     </p>
     <div class="projects__wrap">
       <div
-        :class="'item item-' + projectCard.id + ' d-flex flex-column'"
-        v-for="(projectCard, index) in indexPageCards(0, 7, 2, 4)"
+        :class="'item item-' + (index + 1) + ' d-flex flex-column'"
+        v-for="(projectCard, index) in indexPageCards(4, 8, 11, 21)"
         :key="index"
       >
         <img :src="projectCard.photo" :alt="'item-' + projectCard.id" />
         <div class="projects__cart d-flex align-center">
           <div class="projects__text">
-            <p class="projects__name text-serif">{{ projectCard.style }} {{ projectCard.group }}</p>
+            <p class="projects__name text-serif">
+              {{ projectCard.style }} {{ projectCard.group }}
+            </p>
             <p class="projects__group">{{ projectCard.group }}</p>
           </div>
-          <a href="#" class="projects__btn"
+          <router-link :to="`/project/${projectCard.id}`" class="projects__btn"
             ><svg
               xmlns="http://www.w3.org/2000/svg"
               width="10"
@@ -48,7 +50,7 @@
                 stroke-linejoin="round"
               />
             </svg>
-          </a>
+          </router-link>
         </div>
       </div>
     </div>
@@ -97,7 +99,7 @@
     <div class="blog__wrap d-flex">
       <div
         class="blog__card"
-        v-for="card in indexPageCards(1, 3, 5, 6, 7, 2)"
+        v-for="card in indexPageCards(16, 10, 22)"
         :key="card.id"
       >
         <div class="blog__img">
@@ -109,7 +111,7 @@
         </p>
         <div class="blog__footer d-flex align-center">
           <p class="blog__data">{{ card.data }}</p>
-          <a :href="card.link" class="blog__btn">
+          <router-link :to="`/style/${card.id}`" class="blog__btn">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="10"
@@ -125,7 +127,7 @@
                 stroke-linejoin="round"
               />
             </svg>
-          </a>
+          </router-link>
         </div>
       </div>
     </div>
@@ -162,35 +164,6 @@ export default {
           link: require("@/assets/img/Photo-4.jpg"),
           name: "Modern Kitchan",
           group: "Decor / Artchitecture",
-        },
-      ],
-      designCardsDop: [
-        {
-          photo: "blog-1",
-          src: require("@/assets/img/blog-1.jpg"),
-          signature: "Kitchan Design",
-          text: "Let’s Get Solution For Building Construction Work",
-          data: "26 December,2022",
-          link: "#",
-          tags: "Kitchan Design",
-        },
-        {
-          photo: "blog-2",
-          src: require("@/assets/img/blog-2.jpg"),
-          signature: "Living Design",
-          text: "Low Cost Latest Invented Interior Designing Ideas.",
-          data: "22 December,2022",
-          link: "#",
-          tags: "Living Design",
-        },
-        {
-          photo: "blog-3",
-          src: require("@/assets/img/blog-3.jpg"),
-          signature: "Interior Design",
-          text: "Best For Any Office & Business Interior Solution",
-          data: "25 December,2022",
-          link: "#",
-          tags: "Interior Design",
         },
       ],
     };

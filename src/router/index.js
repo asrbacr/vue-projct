@@ -18,9 +18,15 @@ const routes = [
     props: true,
   },
   {
-    path: "/blog",
-    name: "Blog",
+    path: "/blog/:pageNumber?",
+    name: "blog",
     component: () => import("@/pages/BlogPage.vue"),
+  },
+  {
+    path: "/style/:id",
+    name: "blogDetails",
+    component: () => import("@/pages/BlogDetailsPage.vue"),
+    props: true,
   },
   {
     path: "/:CatchAll(.*)",
@@ -32,9 +38,9 @@ const router = createRouter({
   history: createWebHistory(process.env.BASE_URL),
   routes,
   scrollBehavior(to, form, savePosition) {
-    return {
-      top: 0,
-    };
+    if (to.name == "blogDetails" || to.name == "blog") return;
+
+    return { top: 0 };
   },
 });
 export default router;
